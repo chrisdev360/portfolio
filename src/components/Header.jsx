@@ -1,7 +1,7 @@
 const links = [
   ['sobre-mi', 'Sobre mí'],
   ['formacion', 'Formación y experiencia'],
-  ['habilidades', 'Habilidades'],
+  ['habilidades', 'Tecnologías'],
   ['proyectos', 'Proyectos'],
 ]
 

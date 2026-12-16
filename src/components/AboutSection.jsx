@@ -6,12 +6,12 @@ export default function AboutSection() {
       </div>
       <div className="about-grid">
         <div className="portrait" role="img" aria-label="Espacio para fotografía de perfil">
-          <span className="portrait-mark">[Foto de perfil]</span>
+          <img src="/perfil.jpg" alt="Christian Emmanuel Bazán Calderón" />
         </div>
         <div className="about-copy">
-          <p className="lead">sdddsds.</p>
+          <p className="lead">Ingeniero en Sistemas Computacionales</p>
           <p>
-            Soy desarrollador de software, con título en Ingeniería en Sistemas Computacionales, con interés y experiencia en el desarrollo web.
+            Soy desarrollador de software, con título en Ingeniería en Sistemas Computacionales del TecNM (Tecnológico Nacional de México), con interés y experiencia en el desarrollo web.
           </p>
           <p>
             Me apasiona la tecnología, la lógica y la resolución de problemas. Me gusta analizar desafíos, encontrar soluciones eficientes y transformar ideas en aplicaciones funcionales. Tengo experiencia trabajando con tecnologías como C#, Python, JavaScript y React, así como en el desarrollo de aplicaciones web, APIs y gestión de bases de datos.

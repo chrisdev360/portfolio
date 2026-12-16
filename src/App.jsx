@@ -17,11 +17,7 @@ export default function App() {
         <SkillsSection />
         <ProjectsSection />
       </main>
-      <footer className="site-footer">
-        <span>[Tu nombre]</span>
-        <span>Diseñado y construido con intención.</span>
-        <a href="mailto:hola@ejemplo.com">Contacto</a>
-      </footer>
+
     </>
   )
 }

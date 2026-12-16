@@ -81,6 +81,19 @@ const marks = {
       </svg>
     ),
   },
+  React: {
+    label: 'React',
+    shape: (
+      <svg viewBox="0 0 128 128" aria-hidden="true">
+        <circle cx="64" cy="64" r="11.4" fill="#61DAFB" />
+        <g fill="none" stroke="#61DAFB" strokeWidth="5.5">
+          <ellipse cx="64" cy="64" rx="56" ry="21.5" />
+          <ellipse cx="64" cy="64" rx="56" ry="21.5" transform="rotate(60 64 64)" />
+          <ellipse cx="64" cy="64" rx="56" ry="21.5" transform="rotate(120 64 64)" />
+        </g>
+      </svg>
+    ),
+  },
 }
 
 export function ToolLogo({ name }) {
